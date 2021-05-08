@@ -1,0 +1,5 @@
+* Prima di tutto devi scaricare e installare Cisco Webex **Meetings** da [**qui**](https://www.webex.com/downloads.html), occhio a scaricare quello che vedi nell'immagine sotto anziché la prima cosa che viene proposta  
+![meetings](https://github.com/stignarnia/Webex-Launcher-Auto/blob/main/Wiki%20images/meetings.png)
+* Poi devi aprire meetings e accedere con l'account del Poli
+* Successivamente devi aprire il browser che deciderai di far usare al programma e aprire [**questa pagina**](https://politecnicomilano.webex.com/), seguendo la procedura di accesso
+* Infine, apri il programma e segui le istruzioni. Enjoy!
