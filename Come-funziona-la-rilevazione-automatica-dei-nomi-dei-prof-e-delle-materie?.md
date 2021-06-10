@@ -1,4 +1,4 @@
-Una volta abilitata l'opzione e salvato le impostazioni, ti verrà proposto di entrare nei servizi online. Il programma quindi aprirà la home dei servizi con il browser da te definito. Tu dovrai solo raggiungere la pagina dell'orario, selezionare il semestre nel caso ti venga chiesto, rimettere il programma in primo piano e premere OK.  
+Una volta abilitata l'opzione e salvato le impostazioni, ti verrà proposto di entrare nei servizi online. Il programma quindi aprirà la pagina orario dei servizi con il browser di default. Tu dovrai solo accedere, anche con SPID o CIE.  
   
 A questo punto verrà copiato il codice HTML della pagina dell'orario e verrà chiusa la scheda, poi ti verrà chiesto di abbinare ogni prof alla sua materia, in questo modo:  
 ![assegnaprof](https://github.com/stignarnia/Webex-Launcher-Auto/blob/main/Wiki%20images/assegnaprof.png)  
